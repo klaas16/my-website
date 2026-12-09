@@ -1,8 +1,8 @@
 import { useState } from "react";
-import BookCard from "../components/BookCard.jsx";
-import BookDialog from "../components/BookDialog.jsx";
+import BookCard from "./BookCard.jsx";
+import BookDialog from "./BookDialog.jsx";
 import Greeting from "../components/Greeting.jsx";
-import books from "../data/books.js";
+import books from "./books.js";
 
 function BooksExample() {
     const [selectedBook, setSelectedBook] = useState(null);
