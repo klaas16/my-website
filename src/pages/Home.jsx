@@ -6,11 +6,11 @@ function Home() {
                 I'm currently studying Computer-Science as a Bachelor at <span className="text-green">CvO-University-Oldenburg</span> in Oldenburg. I love learning new things, which I will be documenting here on my website. Feel free to write me an E-Mail :)
             </p>
             <div className="mt-6 flex gap-4">
-                <a className="text-snow/70 hover:text-green transition-colors font-body hover:underline" href="https://github.com/klaas16">Github</a>
-                <a className="text-snow/70 hover:text-green transition-colors font-body hover:underline" href="https://linkedin.com/in/klaas-petermann-4385ba37b">LinkedIn</a>
+                <a className="text-snow/70 hover:text-green transition-colors font-body hover:underline" target="_blank" rel="noreferrer" href="https://github.com/klaas16">GitHub</a>
+                <a className="text-snow/70 hover:text-green transition-colors font-body hover:underline" target="_blank" rel="noreferrer" href="https://linkedin.com/in/klaas-petermann-4385ba37b">LinkedIn</a>
             </div>
         </>
     )
 }
 
-export default Home;
+export default Home

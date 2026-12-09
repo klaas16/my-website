@@ -2,18 +2,20 @@ import {Link} from "react-router-dom";
 
 function Navbar(){
     return (
-        <nav className="flex justify-between max-w-4xl mx-auto px-6 py-4 items-center">
-            <h1 className="font-heading text-4xl text-snow">
-                <Link to="/">Klaas</Link>
-            </h1>
+        <nav className="w-full text-sm text-snow/70">
+            <div className="flex items-center justify-between max-w-7xl mx-auto px-6 py-6">
+                <div className="font-heading text-xl text-snow">
+                    <Link className="text-snow/70 hover:text-green transition-colors font-body hover:underline" to="/">Home</Link>
+                </div>
 
-            <div className="flex gap-4">
-                <Link to="/about">About</Link>
-                <Link to="/posts">Posts</Link>
-                <Link to="/projects">Projects</Link>
+                <div className="flex gap-4">
+                    <Link className="text-snow/70 hover:text-green transition-colors font-body hover:underline" to="/about">About</Link>
+                    <Link className="text-snow/70 hover:text-green transition-colors font-body hover:underline" to="/posts">Posts</Link>
+                    <Link className="text-snow/70 hover:text-green transition-colors font-body hover:underline" to="/projects">Projects</Link>
+                </div>
             </div>
         </nav>
     )
 }
 
-export default Navbar;
+export default Navbar
