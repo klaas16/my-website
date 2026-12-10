@@ -33,15 +33,13 @@ jobs:
       - name: Install lftp
         run: sudo apt-get update && sudo apt-get install -y lftp
 
+
       - name: Deploy website via SFTP
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          lftp -e "
-            set sftp:auto-confirm yes
-            mirror -R --verbose dist/ public_html/
-            bye
-          " -u "$FTP_USERNAME","$FTP_PASSWORD" "sftp://$FTP_SERVER:22"
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "sftp://$FTP_SERVER:22" \
+            -e "set sftp:auto-confirm yes; mirror -R --verbose dist/ /public_html/; bye"
       
